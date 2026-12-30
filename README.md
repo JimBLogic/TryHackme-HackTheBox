@@ -1,42 +1,30 @@
-# TryHackMe and Hack The Box learning evidence
+# TryHackMe & Hack The Box Academy
 
 **English** · [Español](README.es.md)
 
-A concise record of verified hands-on cybersecurity training completed through TryHackMe and Hack The Box Academy.
+A learning evidence collection for hands-on cybersecurity training. Follow the links below to inspect the original platform records.
 
-This repository contains profile and achievement evidence only. It does **not** publish room answers, active-machine solutions, flags, credentials, or challenge walkthroughs.
+![Two learning platforms: TryHackMe live profile badge and two Hack The Box Academy achievement links](assets/learning-overview.en.svg)
 
-## TryHackMe — live profile
+## 01 · TryHackMe
 
 [![Live TryHackMe profile for JimBLogic](https://tryhackme-badges.s3.amazonaws.com/JimBLogic.png)](https://tryhackme.com/p/JimBLogic)
 
-The image above is generated from the public `JimBLogic` account by TryHackMe. It replaces the old static screenshots and reflects the latest rank and level made available by the platform. Open the linked profile for the current room-completion history, badges, streaks, capability information, and activity.
+[**Open the public TryHackMe profile**](https://tryhackme.com/p/JimBLogic)
 
-- **Username:** `JimBLogic`
-- **Public profile:** [tryhackme.com/p/JimBLogic](https://tryhackme.com/p/JimBLogic)
-- **Evidence type:** live platform-generated profile badge and public account
+The platform-generated badge reflects the information currently made available by TryHackMe. The linked public profile is the source for room-completion history, badges and activity. Older screenshots are retained as historical artifacts, not current progress.
 
-## Hack The Box Academy — verified achievements
+## 02 · Hack The Box Academy
 
-The following public achievement links remain directly verifiable through Hack The Box Academy:
+| Published achievement | Official evidence |
+| --- | --- |
+| Academician | [View achievement](https://academy.hackthebox.com/achievement/badge/0c6246a5-e11c-11ee-b18d-bea50ffe6cb4) |
+| Our Favorite Seabird | [View achievement](https://academy.hackthebox.com/achievement/badge/2f425309-f326-11ee-b18d-bea50ffe6cb4) |
 
-### Academician
+A public HTB account profile URL has not been verified. No HTB username, rank, points or Labs statistics are claimed here. These are achievement links, not a claim of professional certification.
 
-[View the Academician achievement](https://academy.hackthebox.com/achievement/badge/0c6246a5-e11c-11ee-b18d-bea50ffe6cb4)
+## About this collection
 
-### Our Favorite Seabird
+This repository presents learning evidence only: no room answers, active-machine solutions, flags, credentials or challenge walkthroughs. Official links take precedence over static screenshots because they let readers review the source directly.
 
-[View the Our Favorite Seabird achievement](https://academy.hackthebox.com/achievement/badge/2f425309-f326-11ee-b18d-bea50ffe6cb4)
-
-Hack The Box now provides a unified public profile that automatically synchronizes account achievements and certifications. I could not verify a public `JimBLogic` HTB profile URL, so no username, rank, points, or Labs statistics are claimed here. Once that account profile is made public, its official share link can replace this note without relying on screenshots.
-
-## Why live links are preferred
-
-- Platform-generated evidence stays fresher than manually uploaded screenshots.
-- Recruiters can verify the source directly.
-- The repository avoids storing unnecessary profile imagery and personal metadata.
-- Progress remains separate from room solutions and platform-restricted content.
-
-## Related portfolio
-
-[View the full hands-on learning journey](https://jimblogic.github.io/#journey)
+[View the full learning journey in my portfolio](https://jimblogic.github.io/#journey).
