@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="title desc">
+  <title id="title">Dos plataformas de aprendizaje</title>
+  <desc id="desc">TryHackMe: insignia de perfil en directo. Hack The Box Academy: dos enlaces de logros publicados. Consulta las fuentes originales.</desc>
+  <rect x="1" y="1" width="898" height="248" rx="18" fill="#101827" stroke="#334155"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="32" y="38" fill="#f1f5f9" font-size="24" font-weight="700">Formación práctica en ciberseguridad</text>
+    <text x="32" y="62" fill="#a9bacd" font-size="15">Dos plataformas · evidencias enlazadas</text>
+    <rect x="32" y="82" width="408" height="116" rx="12" fill="#192638" stroke="#42546a"/>
+    <rect x="460" y="82" width="408" height="116" rx="12" fill="#192638" stroke="#42546a"/>
+    <text x="54" y="108" fill="#58a6ff" font-size="13" font-weight="700">01 · PERFIL</text>
+    <text x="54" y="138" fill="#f1f5f9" font-size="24" font-weight="700">TryHackMe</text>
+    <text x="54" y="169" fill="#d3deeb" font-size="17">Insignia dinámica del perfil</text>
+    <text x="482" y="108" fill="#58a6ff" font-size="13" font-weight="700">02 · LOGROS</text>
+    <text x="482" y="138" fill="#f1f5f9" font-size="24" font-weight="700">Hack The Box Academy</text>
+    <text x="482" y="169" fill="#d3deeb" font-size="17">2 enlaces de logros</text>
+    <text x="32" y="229" fill="#a9bacd" font-size="14">Consulta las fuentes originales a continuación · Sin respuestas ni soluciones</text>
+  </g>
+</svg>
