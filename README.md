@@ -27,4 +27,4 @@ A public HTB account profile URL has not been verified. No HTB username, rank, p
 
 This repository presents learning evidence only: no room answers, active-machine solutions, flags, credentials or challenge walkthroughs. Official links take precedence over static screenshots because they let readers review the source directly.
 
-[View the full learning journey in my portfolio](https://jimblogic.github.io/#journey).
+[View the full learning journey in my portfolio](https://jimblogic.github.io/certifications/).
