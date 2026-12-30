@@ -27,4 +27,4 @@ No se ha verificado una URL pública del perfil de HTB. Por ello, no se afirma n
 
 Este repositorio solo presenta evidencias de aprendizaje: no incluye respuestas de salas, soluciones de máquinas activas, flags, credenciales ni guías de resolución de retos. Se da prioridad a los enlaces oficiales frente a las capturas estáticas porque permiten consultar directamente la fuente.
 
-[Consulta el recorrido completo de formación en mi portfolio](https://jimblogic.github.io/#journey).
+[Consulta el recorrido completo de formación en mi portfolio](https://jimblogic.github.io/certifications/).
