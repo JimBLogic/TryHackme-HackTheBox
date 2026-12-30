@@ -1,5 +1,7 @@
 # TryHackMe and Hack The Box learning evidence
 
+**English** · [Español](README.es.md)
+
 A concise record of verified hands-on cybersecurity training completed through TryHackMe and Hack The Box Academy.
 
 This repository contains profile and achievement evidence only. It does **not** publish room answers, active-machine solutions, flags, credentials, or challenge walkthroughs.
